@@ -1,0 +1,406 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #000;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.sidebar{
+    width: 300px;
+    background-color: #030303;
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    padding: 10px;
+}
+
+.sidebar-nav{
+    background-color: #111111;
+    border-radius: 10px;
+    padding: 20px 10px;
+    margin-bottom: 10px;
+}
+
+.sidebar-nav .logo{
+    width: 120px;
+}
+.sidebar-nav .logo img{
+    width: 100%;
+}
+
+.sidebar-nav ul{
+    list-style: none;
+}
+.sidebar-nav ul li{
+    padding: 10px 20px;
+}
+.sidebar-nav ul li a{
+    text-decoration: none;
+    color: #b3b3b3;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.sidebar-nav ul li a span{
+    padding-left: 10px;
+}
+.home span{
+    color: white;
+}
+
+.library::after{
+    content: '+';
+    float: right;
+    text-align: center;
+    font-weight: 400;    
+}
+.create-playlist{
+    background-color: #302f2f;
+    color: white;
+    padding: 30px 15px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+.podcast{
+    background-color: #302f2f;
+    color: white;
+    padding: 30px 15px;
+    border-radius: 10px;
+}
+.sidebar-scroll{
+    height: 120px;
+    overflow-y: auto;
+}
+.sidebar-scroll::-webkit-scrollbar{
+    background: transparent;
+}
+.sidebar-scroll::-webkit-scrollbar-thumb{
+    background: transparent;
+    width: 10px;
+}
+.sidebar-scroll:hover::-webkit-scrollbar-thumb{
+    background-color: #696666;
+    width: 5px;
+}
+.create-playlist h4{
+    font-size: 13px;
+    
+}
+.create-playlist p{
+    font-size: 12px;
+    margin: 12px 0;
+}
+.create-playlist button{
+    padding: 8px 15px;
+    border: 0;
+    outline: 0;
+    border-radius: 20px;
+    font-weight: 600px;
+    font-weight: bolder;
+    background-color: white;
+    margin-top: 5px;
+}
+.create-playlist button:hover{
+    padding: 9px 17px;
+    background-color: #cec8c8;
+}
+.podcast h4{
+    font-size: 13px;
+}
+.podcast p{
+    font-size: 12px;
+    margin: 12px 0;
+}
+.podcast button{
+    padding: 8px 15px;
+    border: 0;
+    outline: 0;
+    border-radius: 20px;
+    font-weight: 600px;
+    font-weight: bolder;
+    background-color: white;
+    margin-top: 5px;
+}
+.podcast button:hover{
+    padding: 9px 17px;
+    background-color: #cec8c8;
+}
+.legal{
+    background-color: #111111;
+}
+.legal ul li a{
+    text-decoration: none;
+    color:  #b3b3b3;
+    font-size: 9px;
+    font-weight: 500;
+    margin: 0 6px;
+}
+.legal ul{
+    list-style: none;
+    margin-top: 10px;
+}
+.legal ul li{
+    padding: 0;
+    padding-bottom: 8px;
+}
+.legal ul li a:hover{
+    text-decoration: underline;
+}
+.eng-btn{
+    padding: 20px 8px;
+}
+.eng-btn button{
+    padding: 10px 20px;
+    background: transparent;
+    color: white;
+    border: 0;
+    outline: none;
+    border: 1px solid #818080;
+    border-radius: 20px;
+    margin: 10px 0;
+}
+.eng-btn button:hover{
+    padding: 11px 21px;
+    border: 1px solid white;
+}
+.main-section{
+    margin-left: 300px;
+    background: #181818;
+    height: 100vh;
+    overflow-y: auto;
+    margin-bottom: 80px;
+}
+.main-section::-webkit-scrollbar{
+    background: transparent;
+}
+.main-section::-webkit-scrollbar-thumb{
+    background: transparent;
+    width: 10px;
+}
+.main-section:hover::-webkit-scrollbar-thumb{
+    background-color: #696666;
+    width: 5px;
+}
+
+.main-section .top-nav{
+    padding: 20px 30px;
+    background: #121013;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.prev-btn button {
+    
+    background: black;
+    height: 50px;
+    width: 50px;
+    border: 0;
+    outline: 0;
+    border-radius: 50%;
+    align-items: center;
+}
+.prev-btn button i{
+    color: #838181;
+    font-size: 22px;
+    margin-right: 10px;
+}
+.login-btn .sign-up{
+    background: transparent;
+    border: 0;
+    outline: 0;
+    color: #838181;
+    font-size: 16px;
+    font-weight: 600;
+    margin-right: 30px;
+}
+.login-btn .sign-up:hover{
+    color: white;
+    font-size: 17px;
+}
+.login-btn .login{
+    padding: 12px 20px;
+    border-radius: 20px;
+    background: white;
+    border: 0;
+    outline: 0;
+    color: black;
+    font-size: 16px;
+    font-weight: 550;
+}
+.login-btn .login:hover{
+    background: #c5c2c2;
+    padding: 13px 21px;
+    border-radius: 21px;
+}
+.popular-artists{
+    padding: 20px 40px;
+}
+.popular-artists .card .item p{
+    color: #9b9898;
+}
+.popular-artists h2{
+    color: white;
+    font-size: 20x;
+    margin-bottom: 22px;
+}
+.popular-artists h2:hover{
+    text-decoration: underline;
+}
+.popular-artists .card{
+    display: flex;
+    gap: 20px;
+    overflow: hidden;
+}
+.popular-artists .card .item{
+    min-width: 140px;
+    width: 190px;
+    cursor: pointer;
+    border-radius: 6px;
+    padding: 15px;
+}
+.popular-artists .card .item:hover{
+    background-color: #282828;
+}
+.popular-artists .card .item img{
+    width: 100%;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+.popular-artists .item h4{
+    color: white;
+    font-size: 14px;
+    font-weight: 400;
+}
+.popular-artists .item p{
+    color: white;
+    font-size: 13px;
+    margin-top: 10px;
+}
+.popular-artists .play-button{
+    position: relative;
+}
+.popular-artists .play-button i{
+    position: absolute;
+    background: #20b855;
+    border-radius: 100%;
+    padding: 13px 14px;
+    right: 8px;
+    top: -60px;
+    opacity: 0;
+    transition: 0.3s ease all;
+}
+.popular-artists .card .item:hover .play-button i{
+    opacity: 1;
+}
+.popular-artists .popular-albums{
+    margin-top: 30px;
+}
+
+.popular-artists .popular-albums .card .item img{
+    border-radius: 4px;
+}
+
+.footer-section{
+    padding: 20px 40px;
+}
+.footer-section .footer{
+    display: flex;
+    justify-content: space-between;
+    margin: 40px;
+}
+.footer-section .footer .footer-links{
+    display: flex;
+    justify-content: space-between;
+    gap: 60px;
+}
+.footer-section .footer .footer-links .footer-column{
+    margin: 0 12px;
+}
+.footer-section .footer .footer-links div{
+    color: white;
+    font-weight: 600px;
+    margin-bottom: 12px;
+    font-size: 16px;
+}
+.footer-section .footer .footer-links ul li{
+    list-style: none;
+    margin: 6px 0;
+}
+.footer-section .footer .footer-links ul li a{
+    text-decoration: none;
+    color: #818080;
+    font-size: 14px;
+    cursor: pointer;
+}
+.footer-section .footer .footer-links ul li a:hover{
+    color: white;
+    text-decoration: underline;
+}
+.social-links i{
+    color: white;
+    font-size: 12px;
+    background: #353434;
+    padding: 12px;
+    border-radius: 50%;
+    margin: 0 5px;
+    position: relative;
+    left: 6px;
+    top: -2px;
+    cursor: pointer;
+}
+.social-links i:hover{
+    background: #6d6b6b;
+}
+
+hr{
+    margin: 20px 40px;
+    margin-bottom: 100px;
+    border: 0;
+    outline: 0;
+    border: 0.1px solid #575656;
+}
+.copyright{
+    padding: 0 40px;
+    margin-bottom: 50px;
+    color: #818080;
+    font-size: 14px;
+    position: relative;
+    top: -56px;
+}
+.preview{
+    display: flex;
+    justify-content: space-between;
+    background: linear-gradient(to right, #dd05cf, #509bf5);
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 12px 40px;
+    border: 5px solid;
+}
+.preview h4{
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: white;
+}
+.preview p{
+    font-size: 16px;
+    font-weight: 400;
+    color: white;
+}
+.preview .pre-button button{
+    padding: 12px 30px;
+    border: 0;
+    outline: 0;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 600;
+    color: black;
+}
+
+
+
